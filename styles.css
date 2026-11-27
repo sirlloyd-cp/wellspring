@@ -21,7 +21,7 @@ a:focus-visible { outline: 3px solid #227557; outline-offset: 5px; }
 .site-header, .footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .site-header { min-height: 5rem; border-bottom: 1px solid var(--line); }
 .brand { display: inline-flex; align-items: center; gap: .6rem; font-weight: 700; text-decoration: none; }
-.mark { display: grid; place-items: center; width: 2rem; aspect-ratio: 1; border-radius: 50%; background: var(--ink); color: var(--paper); font: 1.25rem var(--display); }
+.mark { display: block; width: 2.5rem; height: 2.5rem; border-radius: .55rem; }
 .hero { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(2rem, 7vw, 6rem); padding-block: clamp(3rem, 8vw, 7.5rem); }
 .eyebrow { font-size: .875rem; letter-spacing: .13em; text-transform: uppercase; font-weight: 700; margin: 0 0 .9rem; }
 h1, h2, blockquote { font-family: var(--display); font-weight: 400; line-height: 1.02; margin: 0; }
